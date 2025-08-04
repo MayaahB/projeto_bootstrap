@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Bootstrap</title>    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .navbar-nav .nav-link.active {
+            color:#faf8f9;
+            background-color: #18206a;
+        }
+
+        .nav-link {
+            text-align: center;
+        }
+
+        section {
+            height: 100vh;
+            background-color: #fff;
+            padding-top: 70px;
+        }
+
+        header  {
+            position: sticky;
+            top: 0;
+            left: 0;
+            background-color: #faf8f9;
+        }
+
+        h1, h3, div, a {
+            color: #18206a;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .btn {
+            background-color: #02083c;
+            
+        }
+    </style>
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <h1>Tour Gastronômico</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                    <nav class="collapse navbar-collapse justify-content-end" id="menu">
+                        <ul class="nav navbar-nav nav-pills">
+                            <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#curiosidade">Curiosidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#saiba">Saiba mais</a>
+                    </li>
+                        </ul>
+                    </nav>
+            </div>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="#cabecalho"></div>
+    
+    <div id="inicio" class="container">
+        <div id="carousel-exemplo" class="carousel carousel-fade slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div data-bs-interval="3000" class="carousel-item active" >
+                    <img src="https://cdn.pixabay.com/photo/2019/12/19/02/49/pad-thai-4705276_1280.jpg" class="d-block w-100" />
+                    <div class="carousel-caption">
+                        <h2>Pad Thai</h2>
+                    </div>
+                </div>
+                <div data-bs-interval="3000" class="carousel-item active" >
+                    <img src="https://cdn.pixabay.com/photo/2022/11/24/02/05/kimchi-7613313_1280.jpg" class="d-block w-100" />
+                    <div class="carousel-caption">
+                        <h2>Kimchi</h2>
+                    </div>
+                </div>
+                <div data-bs-interval="3000" class="carousel-item active" >
+                    <img src="https://cdn.pixabay.com/photo/2016/01/29/14/02/paella-1168003_1280.jpg" class="d-block w-100" />
+                    <div class="carousel-caption">
+                        <h2>Paella</h2>
+                    </div>
+                </div>
+            </div>
+            <button data-bs-target="#carousel-exemplo" data-bs-slide="prev" class="carousel-control-prev" type="button">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button data-bs-target="#carousel-exemplo" data-bs-slide="next" class="carousel-control-next" type="button">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel-exemplo" class="active" data-bs-slide-to="0" ></button>
+            <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="2"></button>
+        </div>
+    </div>
+    </div>
+    <div class="container">
+        <div class="container my-5">
+    <div class="row g-4">
+        <!-- Card 1 -->
+        <h3 id="curiosidade">Curiosidades</h3>
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card">
+                <div class="card-header">
+                Prato Tailandes - Pad Thai
+                </div>
+                <img src="https://cdn.pixabay.com/photo/2019/08/16/09/31/pad-thai-4409871_1280.jpg" class="card-img-top" alt="Imagem de Pad Thai">
+                <div class="card-body">
+                    <h4 class="card-title">Pad Thai</h4>
+                    <p class="card-text">
+                        O prato mais famoso da Tailândia é o Pad Thai. É um prato de macarrão de arroz frito, muito popular tanto entre turistas quanto entre os locais. O Pad Thai é conhecido por sua combinação de sabores agridoce e sua versatilidade, podendo ser encontrado em diversas versões, com diferentes tipos de carne, frutos do mar ou opções vegetarianas.
+                    </p>
+                    <a href="#" class="btn btn-primary">Veja</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card">
+                <div class="card-header">
+                    Prato Coreano - Kimchi
+                </div>
+                <img src="https://cdn.pixabay.com/photo/2022/11/24/02/05/green-onion-7613312_1280.jpg" class="card-img-top" />
+                <div class="card-body">
+                    <h4 class="card-title">Kimchi</h4>
+                    <p class="card-text">
+                        O prato mais famoso da Coreia do Sul é o kimchi. É um acompanhamento tradicional feito de vegetais fermentados, geralmente acelga, temperados com especiarias como pimenta, alho e gengibre. O kimchi é tão popular que é considerado um alimento básico na culinária coreana e apreciado em todo o país.
+                    </p>
+                    <a href="#" class="btn btn-primary">Veja</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card">
+                <div class="card-header">
+                    Prato Espanhol - Paella
+                </div>
+                <img src="https://cdn.pixabay.com/photo/2016/01/29/13/45/paella-1167973_1280.jpg" class="card-img-top" />
+                <div class="card-body">
+                    <h4 class="card-title">Paella</h4>
+                    <p class="card-text">
+                        O prato mais famoso da Espanha é a paella. Originária de Valência, a paella é um prato à base de arroz, geralmente com carnes (como coelho e frango, na versão tradicional) ou frutos do mar, e outros ingredientes como feijão verde, açafrão e, em algumas variações, caracóis. A paella é um símbolo da culinária espanhola e é amplamente apreciada em todo o país e internacionalmente.
+                    </p>
+                    <a href="#" class="btn btn-primary">Veja</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <nav class="nav nav-tabs">
+            <button data-bs-toggle="tab" data-bs-target="#aba1" class="nav-link" type="button">Origens</button>
+            <button data-bs-toggle="tab" data-bs-target="#aba2" class="nav-link" type="button">Ingredientes</button>
+            </nav>
+            <h3 id="saiba">Saiba mais</h3>
+            <div class="tab-content">
+                <div class="tab-pane" id="aba1">
+                    <strong>Origens do Pad Thai</strong>
+                    <p>
+                    Criado na década de 1930, o Pad Thai surgiu como uma forma de unificar a identidade nacional tailandesa e incentivar o consumo de macarrão de arroz pela população local. O queridinho da Tailândia é uma deliciosa combinação de talharim de arroz salteado com legumes frescos, amendoim, moyashi e gergelim.
+                    </p> 
+                    <strong>Origens do Kimchi</strong>
+                    <p>
+                    Kimchi, o prato tradicional de vegetais fermentados da Coreia, é parte integrante da cultura alimentar coreana há milhares de anos.
+                    </p> 
+                    <strong>Origens da Paella</strong>
+                    <p>
+                    A receita original da Paelha nasceu na região de Valência, na Espanha, nos séculos XV e XVI, e era produzida por camponeses da região. Na época, eles saiam para trabalhar e levavam alimentos como arroz, sal e óleo de oliva e, para cozinhar os ingredientes, usavam uma panela rasa e redonda apelidada de “paella”.
+                    </p> 
+                </div>
+                <div class="tab-content" >
+                    <div class="tab-pane" id="aba2">
+                        <strong>Ingredientes do Pad Thai</strong>
+                        <p>
+                            Pad Thai é um macarrão tailandês salteado com um molho agridoce salpicado com amendoim triturado. É feito com macarrão de arroz fino e achatado e quase sempre leva broto de feijão, cebolinha com alho, ovo mexido, tofu firme e uma proteína – a mais popular sendo frango ou camarão.
+                        </p>
+                        <strong>Ingredientes do Kimchi</strong>
+                        <p>
+                            Ingredientes para o kimchi: couve chinesa, rábano, cenoura, cebola-da-primavera, alho, malaguetas em pó, molho de peixe e sal.
+                        </p>
+                        <strong>Ingredientes da Paella</strong>
+                        <p>
+                            A paella valenciana é feita originalmente com arroz, pimentões, açafrão, frango, carne de porco, linguiça, frutos do mar, vagens, coelho, azeite, cebola, alho, dentre outros ingredientes e a paella marinera é uma versão que acrescenta peixes, lagosta e mexilhões à base de arroz.
+                        </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</html>
